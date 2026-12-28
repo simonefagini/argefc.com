@@ -1,23 +1,13 @@
 # S AM Cup
 
-An open 3D model of the S AM Fussball-Cup, the trophy of the Basel S AM Cup.
-The winners engraved on it run from 1992 to 2025.
+A 3D model of the trophy of the Basel S AM Cup, with the winners from 1992 to 2025.
 
 ![The S AM Cup](preview.jpg)
 
-| Folder | Contents |
-|---|---|
-| `model/` | Web-ready `sam-cup.glb` and the Blender source, with layers Foot, Stem, Bowl and S AM plaque |
-| `textures/` | Colour (sRGB), normal (OpenGL), occlusion/roughness/metallic |
-| `reference/` | Photos of the real trophy |
-
-The raw photogrammetry scan is in the repository's Releases, as
-`sam-cup-photogrammetry.zip`.
+`model/` has the Blender file and a `.glb` for the web. In Blender the cup is split into foot, stem, bowl and the S AM plaque. The textures it uses are in `textures/`, and `reference/` has photos of the real thing.
 
 ## Licence
 
-The 3D model, textures, photos and scan are licensed under
-[CC BY 4.0](LICENSE). Credit: ARGE FC.
+You can use the model, textures and photos, also commercially, as long as you credit ARGE FC ([CC BY 4.0](LICENSE)).
 
-Not covered by that licence: the ARGE FC name and logos, and the S AM name and
-lettering. All rights to these remain with their owners.
+This doesn't cover the ARGE FC name and logos, or the S AM name and lettering.

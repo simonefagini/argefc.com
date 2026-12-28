@@ -1,6 +1,5 @@
-# ARGE FC logos
+# Logos
 
-- `bee.ai`: the bee, as a vector
-- `wordmark.ai`: the ARGE FC wordmark, as a vector
+The ARGE FC bee and wordmark, as vector files.
 
-These are not open source. All rights remain with their owners.
+They're here for the club's own use and are not free to reuse.

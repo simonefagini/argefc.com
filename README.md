@@ -1,63 +1,44 @@
 # ARGE FC
 
-Website for **ARGE FC**, a football club founded by a collective of small
-architecture offices to compete in the Basel S AM Cup.
+The website of ARGE FC, a football club of small architecture offices that play the Basel S AM Cup together.
 
-🌐 [argefc.com](https://argefc.com/)
+Live at [argefc.com](https://argefc.com/).
 
-## About
+It's plain HTML, CSS and JavaScript with no build step. The one outside library is [model-viewer](https://modelviewer.dev/), which shows the 3D cup.
 
-A static site — plain HTML, CSS and vanilla JavaScript, no build step,
-no framework, no dependencies. Deployed via GitHub Pages on a custom
-domain.
-
-## Project structure
+## What's where
 
 ```
-.
-├── index.html          Splash / entry page
-├── home.html            Main page: about, offices, friends, editions
-├── 404.html              Custom error page
-├── bee.js                Decorative flying-bee animation (home.html)
-├── script.js              Splash page entry animation (index.html)
-├── 404.js                  404 page exit animation + auto-redirect
-├── style.css / home.css / edition.css / 404.css
-├── resources/              Shared assets (logo, icons, OG image)
-├── CNAME                    Custom domain config for GitHub Pages
-├── .nojekyll                Disables Jekyll processing on GitHub Pages
-├── robots.txt / sitemap.xml  Crawler config
-└── 2022/ … 2026/            One folder per S AM Cup edition, each with
-                             its own edition<year>.html page and photo(s)
+index.html, script.js, style.css     entry page
+home.html, home.css, bee.js          main page and the flying bee
+trophy.html, trophy.css              the cup in 3D
+2022/ to 2026/                       one folder per cup: team photo, names, note
+edition.css, edition-*.js            shared by the edition pages
+404.html, 404.css, 404.js            error page
+resources/                           images and the 3D model the site loads
+assets/                              source files: the cup and the logos
 ```
 
-Each edition page (`/2022/`, `/2023/`, …) follows the same template:
-a back-link to `home.html`, the edition title, a team photo, and a short
-note. Winning editions additionally get a confetti animation
-(`body.is-winner`).
+The 2025 and 2026 folders also hold a photo gallery.
 
-## Local development
+## Run it locally
 
-No build step — just serve the folder:
-
-```bash
+```
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`. Note: the local server won't emulate
-GitHub Pages' automatic `404.html` handling for unmatched routes — open
-`/404.html` directly to check that page.
+Then open http://localhost:8000. The local server doesn't show the 404 page by itself, so open /404.html to see it.
 
-## Deployment
+## Publishing
 
-Pushing to `main` deploys automatically via GitHub Pages. The `CNAME`
-file points the custom domain (`argefc.com`) at the repo.
+Push to `main` and GitHub Pages does the rest.
 
-⚠️ `CNAME` gets silently wiped if GitHub Pages is ever disabled/re-enabled
-or the repo is recreated — if that happens, re-add a file named `CNAME`
-containing `argefc.com` and re-set the custom domain in the repo's Pages
-settings.
+If Pages is ever switched off and on again, the `CNAME` file can disappear. Put it back with `argefc.com` inside and set the domain again in the repo settings.
+
+## The cup and the logos
+
+The 3D cup is free to reuse with credit, see [assets/cup](assets/cup). The logos are not, see [assets/logos](assets/logos).
 
 ## Credits
 
-Visual identity and teamwear by [Studio Bosco Ferreira](https://www.boscoferreira.com/).
-Website by [SUPERFLUO](https://superfluo.cc/).
+Visual identity and teamwear by [Studio Bosco Ferreira](https://www.boscoferreira.com/). Website by [SUPERFLUO](https://superfluo.cc/).
