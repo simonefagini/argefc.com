@@ -4,7 +4,7 @@ A 3D model of the trophy of the Basel S AM Cup, with the winners from 1992 to 20
 
 ![The S AM Cup](preview.jpg)
 
-`model/` has the Blender file and a `.glb` for the web. In Blender the cup is split into foot, stem, bowl and the S AM plaque. The textures it uses are in `textures/`, and `reference/` has photos of the real thing.
+`model/` has the Blender file and a `.glb` for the web. `sam-cup-base.blend` is the plain quad mesh from before sculpting, if you want to reshape it. In Blender the cup is split into foot, stem, bowl and the S AM plaque. The textures it uses are in `textures/`, and `reference/` has photos of the real thing.
 
 ## Licence
 
