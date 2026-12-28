@@ -820,7 +820,7 @@ function startFlight() {
 
 
     /*
-    Position and rotate the PNG so that
+    Position and rotate the SVG so that
     it remains tangent to the route.
     */
 
